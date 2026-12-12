@@ -32,11 +32,21 @@ Step 2: Resolution
   - Explain process for coming up with reasonable causes the problem could be coming from
     
   - Test hypotheses (screenshot implementing fix)
-    
+
+<img width="1278" height="703" alt="Screenshot 2026-11-30 082920" src="https://github.com/user-attachments/assets/48ae280c-284d-48d2-9b06-714e71c07065" />
+
   - Verify the fix (screenshot verification)
+
+<img width="1278" height="704" alt="Screenshot 2026-11-30 083013" src="https://github.com/user-attachments/assets/57c05f10-6352-4c09-a2ff-f281531d8788" />
+
+<img width="1278" height="610" alt="Screenshot 2026-11-30 085239" src="https://github.com/user-attachments/assets/f46e383f-9478-4f31-a6b0-1e276a50a90e" />
+
 
 Step 3: Documentation
 - 3.1 Documentation
 - - If you cannot resolve the ticket, escalate it (Screenshot escalation of ticket documentation)
     
 - - Conclusion (screenshot ticket documentation)
+ 
+<img width="1278" height="198" alt="Screenshot 2026-11-30 090516" src="https://github.com/user-attachments/assets/30b89892-3a1e-4d95-8206-67ae79bc6bec" />
+
