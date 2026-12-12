@@ -2,6 +2,7 @@ My account keeps getting locked out every half hour, even though I haven’t cha
 
 <img width="1270" height="418" alt="Screenshot 2026-11-29 015144" src="https://github.com/user-attachments/assets/c7897c32-36cf-44d8-a175-52e9aa2f7808" />
 
+<img width="1277" height="677" alt="Screenshot 2026-11-30 091945" src="https://github.com/user-attachments/assets/37a05529-be04-465a-8a8a-6831d44e566f" />
 
 Step 1: Investigation
 - 1.0 Greet the user and inform them that you will look into the issue and get back to them as soon as possible (Screenshot)
@@ -13,9 +14,6 @@ Step 1: Investigation
   - Did anything change before it started happening?
  
   <img width="1279" height="422" alt="Screenshot 2026-11-30 000741" src="https://github.com/user-attachments/assets/4de32138-c04e-47f0-8a43-7dcecfdcf14c" />
-
-<img width="1277" height="677" alt="Screenshot 2026-11-30 091945" src="https://github.com/user-attachments/assets/37a05529-be04-465a-8a8a-6831d44e566f" />
-
 
 Step 2: Resolution
 - 2.1 Hypothesize
