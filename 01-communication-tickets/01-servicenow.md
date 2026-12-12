@@ -1,5 +1,10 @@
 My computer says it can't log me into the domain (Screenshot)
 
+<img width="959" height="350" alt="0-01 comm-screenshot" src="https://github.com/user-attachments/assets/ae04cea1-2df3-4746-ad55-09d69ec4e0d1" />
+
+<img width="291" height="211" alt="Screenshot 2026-11-30 082032" src="https://github.com/user-attachments/assets/09deddf3-f11d-47b3-8cf1-66e39fdc945f" />
+
+
 Step 1: Investigation
 - 1.0 Greet the user and inform them that you will look into the issue and get back to them as soon as possible (Screenshot)
   
@@ -9,6 +14,7 @@ Step 1: Investigation
   - - this checks the scope of the issue, and lets you know if you should troubleshoot the user's device, the network, or the central service
   - Did anything change before it started happening?
 
+<img width="1268" height="410" alt="Screenshot 2026-11-29 010019" src="https://github.com/user-attachments/assets/a26c3901-8468-43da-b2f2-906460180a17" />
 
 Step 2: Resolution
 - 2.1 Hypothesize
